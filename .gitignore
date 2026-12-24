@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration
+.env
+
+# Provided datasets: keep the training data out of source control
+kalpe_datasets*.zip
+transactions_train.csv
+kalpe_datasets/
+*.docx
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
