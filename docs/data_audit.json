@@ -1,0 +1,175 @@
+{
+  "inventory": {
+    "budgets.csv": {
+      "rows": 3602,
+      "columns": [
+        "user_id",
+        "categorie",
+        "plafond_mensuel_fcfa"
+      ],
+      "missing": {},
+      "duplicate_rows": 0
+    },
+    "calendrier_evenements.csv": {
+      "rows": 17,
+      "columns": [
+        "date",
+        "evenement"
+      ],
+      "missing": {},
+      "duplicate_rows": 0
+    },
+    "categories.csv": {
+      "rows": 15,
+      "columns": [
+        "code",
+        "libelle",
+        "type"
+      ],
+      "missing": {},
+      "duplicate_rows": 0
+    },
+    "corrections_utilisateurs.csv": {
+      "rows": 7023,
+      "columns": [
+        "transaction_id",
+        "user_id",
+        "libelle",
+        "categorie_initiale",
+        "categorie_corrigee",
+        "date_correction"
+      ],
+      "missing": {},
+      "duplicate_rows": 0
+    },
+    "modele_soumission_budget.csv": {
+      "rows": 6240,
+      "columns": [
+        "user_id",
+        "categorie",
+        "montant_prevu"
+      ],
+      "missing": {
+        "montant_prevu": 6240
+      },
+      "duplicate_rows": 0
+    },
+    "modele_soumission_categories.csv": {
+      "rows": 64465,
+      "columns": [
+        "transaction_id",
+        "categorie_predite"
+      ],
+      "missing": {
+        "categorie_predite": 64465
+      },
+      "duplicate_rows": 0
+    },
+    "transactions_test.csv": {
+      "rows": 64465,
+      "columns": [
+        "transaction_id",
+        "user_id",
+        "date_heure",
+        "source",
+        "type_operation",
+        "libelle",
+        "montant_fcfa",
+        "sens"
+      ],
+      "missing": {},
+      "duplicate_rows": 0
+    },
+    "transactions_train.csv": {
+      "rows": 423495,
+      "columns": [
+        "transaction_id",
+        "user_id",
+        "date_heure",
+        "source",
+        "type_operation",
+        "libelle",
+        "montant_fcfa",
+        "sens",
+        "categorie"
+      ],
+      "missing": {
+        "libelle": 2116,
+        "categorie": 8459
+      },
+      "duplicate_rows": 4193
+    },
+    "utilisateurs.csv": {
+      "rows": 610,
+      "columns": [
+        "user_id",
+        "age",
+        "sexe",
+        "profession",
+        "ville",
+        "revenu_mensuel_fcfa",
+        "logement",
+        "date_inscription"
+      ],
+      "missing": {},
+      "duplicate_rows": 0
+    }
+  },
+  "exports_bruts_count": 40,
+  "train": {
+    "rows": 423495,
+    "unique_transaction_ids": 419302,
+    "duplicate_transaction_ids": 4193,
+    "missing": {
+      "libelle": 2116,
+      "categorie": 8459
+    },
+    "invalid_dates": 12688,
+    "date_min": "2024-07-01T06:01:35",
+    "date_max": "2026-06-30T23:55:50",
+    "non_positive_amounts": 1696,
+    "unknown_categories": 8459,
+    "missing_categories": 8459,
+    "missing_libelles": 2116,
+    "unknown_users": 0,
+    "amount_p99": 321000.0,
+    "amount_max": 32750000.0
+  },
+  "test": {
+    "rows": 64465,
+    "unique_transaction_ids": 64465,
+    "duplicate_transaction_ids": 0,
+    "missing": {},
+    "invalid_dates": 0,
+    "date_min": "2024-07-01T06:00:11",
+    "date_max": "2026-06-30T23:57:14",
+    "non_positive_amounts": 0,
+    "unknown_users": 0
+  },
+  "users": {
+    "rows": 610,
+    "unique_user_ids": 610,
+    "missing": {}
+  },
+  "corrections": {
+    "rows": 7023,
+    "missing": {},
+    "duplicate_transaction_user_rows": 0,
+    "unknown_users": 0,
+    "unknown_initial_categories": 0,
+    "unknown_corrected_categories": 0
+  },
+  "budgets": {
+    "rows": 3602,
+    "missing": {},
+    "non_positive_plafonds": 0,
+    "unknown_users": 0,
+    "unknown_categories": 0
+  },
+  "cross_file": {
+    "train_unique_users": 520,
+    "test_unique_users": 80,
+    "train_test_user_overlap": 0,
+    "transaction_id_overlap_train_test": 0
+  }
+}
